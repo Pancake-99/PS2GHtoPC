@@ -1,0 +1,245 @@
+2026-04-22 21:05:18,587 [INFO] main: Starting PS2GHtoPC Application...
+2026-04-22 21:05:19,370 [DEBUG] PIL.Image: Importing AvifImagePlugin
+2026-04-22 21:05:19,385 [DEBUG] PIL.Image: Importing BlpImagePlugin
+2026-04-22 21:05:19,386 [DEBUG] PIL.Image: Importing BmpImagePlugin
+2026-04-22 21:05:19,386 [DEBUG] PIL.Image: Importing BufrStubImagePlugin
+2026-04-22 21:05:19,387 [DEBUG] PIL.Image: Importing CurImagePlugin
+2026-04-22 21:05:19,388 [DEBUG] PIL.Image: Importing DcxImagePlugin
+2026-04-22 21:05:19,390 [DEBUG] PIL.Image: Importing DdsImagePlugin
+2026-04-22 21:05:19,394 [DEBUG] PIL.Image: Importing EpsImagePlugin
+2026-04-22 21:05:19,397 [DEBUG] PIL.Image: Importing FitsImagePlugin
+2026-04-22 21:05:19,399 [DEBUG] PIL.Image: Importing FliImagePlugin
+2026-04-22 21:05:19,401 [DEBUG] PIL.Image: Importing FpxImagePlugin
+2026-04-22 21:05:19,403 [DEBUG] PIL.Image: Image: failed to import FpxImagePlugin: No module named 'olefile'
+2026-04-22 21:05:19,403 [DEBUG] PIL.Image: Importing FtexImagePlugin
+2026-04-22 21:05:19,405 [DEBUG] PIL.Image: Importing GbrImagePlugin
+2026-04-22 21:05:19,405 [DEBUG] PIL.Image: Importing GifImagePlugin
+2026-04-22 21:05:19,405 [DEBUG] PIL.Image: Importing GribStubImagePlugin
+2026-04-22 21:05:19,406 [DEBUG] PIL.Image: Importing Hdf5StubImagePlugin
+2026-04-22 21:05:19,406 [DEBUG] PIL.Image: Importing IcnsImagePlugin
+2026-04-22 21:05:19,409 [DEBUG] PIL.Image: Importing IcoImagePlugin
+2026-04-22 21:05:19,410 [DEBUG] PIL.Image: Importing ImImagePlugin
+2026-04-22 21:05:19,411 [DEBUG] PIL.Image: Importing ImtImagePlugin
+2026-04-22 21:05:19,413 [DEBUG] PIL.Image: Importing IptcImagePlugin
+2026-04-22 21:05:19,414 [DEBUG] PIL.Image: Importing JpegImagePlugin
+2026-04-22 21:05:19,414 [DEBUG] PIL.Image: Importing Jpeg2KImagePlugin
+2026-04-22 21:05:19,414 [DEBUG] PIL.Image: Importing McIdasImagePlugin
+2026-04-22 21:05:19,415 [DEBUG] PIL.Image: Importing MicImagePlugin
+2026-04-22 21:05:19,416 [DEBUG] PIL.Image: Image: failed to import MicImagePlugin: No module named 'olefile'
+2026-04-22 21:05:19,416 [DEBUG] PIL.Image: Importing MpegImagePlugin
+2026-04-22 21:05:19,416 [DEBUG] PIL.Image: Importing MpoImagePlugin
+2026-04-22 21:05:19,419 [DEBUG] PIL.Image: Importing MspImagePlugin
+2026-04-22 21:05:19,419 [DEBUG] PIL.Image: Importing PalmImagePlugin
+2026-04-22 21:05:19,420 [DEBUG] PIL.Image: Importing PcdImagePlugin
+2026-04-22 21:05:19,420 [DEBUG] PIL.Image: Importing PcxImagePlugin
+2026-04-22 21:05:19,421 [DEBUG] PIL.Image: Importing PdfImagePlugin
+2026-04-22 21:05:19,428 [DEBUG] PIL.Image: Importing PixarImagePlugin
+2026-04-22 21:05:19,429 [DEBUG] PIL.Image: Importing PngImagePlugin
+2026-04-22 21:05:19,429 [DEBUG] PIL.Image: Importing PpmImagePlugin
+2026-04-22 21:05:19,429 [DEBUG] PIL.Image: Importing PsdImagePlugin
+2026-04-22 21:05:19,430 [DEBUG] PIL.Image: Importing QoiImagePlugin
+2026-04-22 21:05:19,430 [DEBUG] PIL.Image: Importing SgiImagePlugin
+2026-04-22 21:05:19,430 [DEBUG] PIL.Image: Importing SpiderImagePlugin
+2026-04-22 21:05:19,431 [DEBUG] PIL.Image: Importing SunImagePlugin
+2026-04-22 21:05:19,431 [DEBUG] PIL.Image: Importing TgaImagePlugin
+2026-04-22 21:05:19,432 [DEBUG] PIL.Image: Importing TiffImagePlugin
+2026-04-22 21:05:19,432 [DEBUG] PIL.Image: Importing WebPImagePlugin
+2026-04-22 21:05:19,436 [DEBUG] PIL.Image: Importing WmfImagePlugin
+2026-04-22 21:05:19,437 [DEBUG] PIL.Image: Importing XbmImagePlugin
+2026-04-22 21:05:19,438 [DEBUG] PIL.Image: Importing XpmImagePlugin
+2026-04-22 21:05:19,438 [DEBUG] PIL.Image: Importing XVThumbImagePlugin
+2026-04-22 21:05:20,660 [INFO] controller: Available controllers changed: [{'id': 0, 'name': 'DualSense Wireless Controller', 'display': 'DualSense Wireless Controller (0)'}, {'id': 1, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (1)'}, {'id': 2, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (2)'}]
+2026-04-22 21:05:20,661 [INFO] main: UI update available controllers: [{'id': 0, 'name': 'DualSense Wireless Controller', 'display': 'DualSense Wireless Controller (0)'}, {'id': 1, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (1)'}, {'id': 2, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (2)'}]
+2026-04-22 21:05:20,663 [INFO] controller: Connected to joystick 'DualSense Wireless Controller' (Index: 0)
+2026-04-22 21:05:20,663 [INFO] main: UI update connection change: True, DualSense Wireless Controller
+2026-04-22 21:05:20,735 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:05:20,843 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:05:20,946 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:05:31,495 [INFO] main: Quitting completely...
+2026-04-22 21:05:31,495 [INFO] main: Quitting PS2GHtoPC...
+2026-04-22 21:05:31,497 [INFO] controller: Shutting down controller reader loop
+2026-04-22 21:10:51,721 [INFO] main: Starting PS2GHtoPC Application...
+2026-04-22 21:10:52,487 [DEBUG] PIL.Image: Importing AvifImagePlugin
+2026-04-22 21:10:52,498 [DEBUG] PIL.Image: Importing BlpImagePlugin
+2026-04-22 21:10:52,500 [DEBUG] PIL.Image: Importing BmpImagePlugin
+2026-04-22 21:10:52,500 [DEBUG] PIL.Image: Importing BufrStubImagePlugin
+2026-04-22 21:10:52,501 [DEBUG] PIL.Image: Importing CurImagePlugin
+2026-04-22 21:10:52,502 [DEBUG] PIL.Image: Importing DcxImagePlugin
+2026-04-22 21:10:52,503 [DEBUG] PIL.Image: Importing DdsImagePlugin
+2026-04-22 21:10:52,507 [DEBUG] PIL.Image: Importing EpsImagePlugin
+2026-04-22 21:10:52,510 [DEBUG] PIL.Image: Importing FitsImagePlugin
+2026-04-22 21:10:52,512 [DEBUG] PIL.Image: Importing FliImagePlugin
+2026-04-22 21:10:52,513 [DEBUG] PIL.Image: Importing FpxImagePlugin
+2026-04-22 21:10:52,516 [DEBUG] PIL.Image: Image: failed to import FpxImagePlugin: No module named 'olefile'
+2026-04-22 21:10:52,516 [DEBUG] PIL.Image: Importing FtexImagePlugin
+2026-04-22 21:10:52,517 [DEBUG] PIL.Image: Importing GbrImagePlugin
+2026-04-22 21:10:52,518 [DEBUG] PIL.Image: Importing GifImagePlugin
+2026-04-22 21:10:52,518 [DEBUG] PIL.Image: Importing GribStubImagePlugin
+2026-04-22 21:10:52,518 [DEBUG] PIL.Image: Importing Hdf5StubImagePlugin
+2026-04-22 21:10:52,519 [DEBUG] PIL.Image: Importing IcnsImagePlugin
+2026-04-22 21:10:52,521 [DEBUG] PIL.Image: Importing IcoImagePlugin
+2026-04-22 21:10:52,522 [DEBUG] PIL.Image: Importing ImImagePlugin
+2026-04-22 21:10:52,523 [DEBUG] PIL.Image: Importing ImtImagePlugin
+2026-04-22 21:10:52,523 [DEBUG] PIL.Image: Importing IptcImagePlugin
+2026-04-22 21:10:52,524 [DEBUG] PIL.Image: Importing JpegImagePlugin
+2026-04-22 21:10:52,524 [DEBUG] PIL.Image: Importing Jpeg2KImagePlugin
+2026-04-22 21:10:52,524 [DEBUG] PIL.Image: Importing McIdasImagePlugin
+2026-04-22 21:10:52,524 [DEBUG] PIL.Image: Importing MicImagePlugin
+2026-04-22 21:10:52,525 [DEBUG] PIL.Image: Image: failed to import MicImagePlugin: No module named 'olefile'
+2026-04-22 21:10:52,525 [DEBUG] PIL.Image: Importing MpegImagePlugin
+2026-04-22 21:10:52,525 [DEBUG] PIL.Image: Importing MpoImagePlugin
+2026-04-22 21:10:52,529 [DEBUG] PIL.Image: Importing MspImagePlugin
+2026-04-22 21:10:52,530 [DEBUG] PIL.Image: Importing PalmImagePlugin
+2026-04-22 21:10:52,530 [DEBUG] PIL.Image: Importing PcdImagePlugin
+2026-04-22 21:10:52,531 [DEBUG] PIL.Image: Importing PcxImagePlugin
+2026-04-22 21:10:52,531 [DEBUG] PIL.Image: Importing PdfImagePlugin
+2026-04-22 21:10:52,539 [DEBUG] PIL.Image: Importing PixarImagePlugin
+2026-04-22 21:10:52,540 [DEBUG] PIL.Image: Importing PngImagePlugin
+2026-04-22 21:10:52,540 [DEBUG] PIL.Image: Importing PpmImagePlugin
+2026-04-22 21:10:52,540 [DEBUG] PIL.Image: Importing PsdImagePlugin
+2026-04-22 21:10:52,540 [DEBUG] PIL.Image: Importing QoiImagePlugin
+2026-04-22 21:10:52,541 [DEBUG] PIL.Image: Importing SgiImagePlugin
+2026-04-22 21:10:52,542 [DEBUG] PIL.Image: Importing SpiderImagePlugin
+2026-04-22 21:10:52,543 [DEBUG] PIL.Image: Importing SunImagePlugin
+2026-04-22 21:10:52,543 [DEBUG] PIL.Image: Importing TgaImagePlugin
+2026-04-22 21:10:52,544 [DEBUG] PIL.Image: Importing TiffImagePlugin
+2026-04-22 21:10:52,544 [DEBUG] PIL.Image: Importing WebPImagePlugin
+2026-04-22 21:10:52,548 [DEBUG] PIL.Image: Importing WmfImagePlugin
+2026-04-22 21:10:52,549 [DEBUG] PIL.Image: Importing XbmImagePlugin
+2026-04-22 21:10:52,549 [DEBUG] PIL.Image: Importing XpmImagePlugin
+2026-04-22 21:10:52,551 [DEBUG] PIL.Image: Importing XVThumbImagePlugin
+2026-04-22 21:10:53,773 [INFO] controller: Available controllers changed: [{'id': 0, 'name': 'DualSense Wireless Controller', 'display': 'DualSense Wireless Controller (0)'}, {'id': 1, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (1)'}, {'id': 2, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (2)'}]
+2026-04-22 21:10:53,773 [INFO] main: UI update available controllers: [{'id': 0, 'name': 'DualSense Wireless Controller', 'display': 'DualSense Wireless Controller (0)'}, {'id': 1, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (1)'}, {'id': 2, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (2)'}]
+2026-04-22 21:10:53,773 [INFO] controller: Connected to joystick 'DualSense Wireless Controller' (Index: 0)
+2026-04-22 21:10:53,774 [INFO] main: UI update connection change: True, DualSense Wireless Controller
+2026-04-22 21:10:53,848 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:10:53,958 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:10:54,061 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:10:58,714 [INFO] main: Quitting completely...
+2026-04-22 21:10:58,714 [INFO] main: Quitting PS2GHtoPC...
+2026-04-22 21:10:58,721 [INFO] controller: Shutting down controller reader loop
+2026-04-22 21:15:04,621 [INFO] main: Starting PS2GHtoPC Application...
+2026-04-22 21:15:05,513 [DEBUG] PIL.Image: Importing AvifImagePlugin
+2026-04-22 21:15:05,521 [DEBUG] PIL.Image: Importing BlpImagePlugin
+2026-04-22 21:15:05,522 [DEBUG] PIL.Image: Importing BmpImagePlugin
+2026-04-22 21:15:05,522 [DEBUG] PIL.Image: Importing BufrStubImagePlugin
+2026-04-22 21:15:05,523 [DEBUG] PIL.Image: Importing CurImagePlugin
+2026-04-22 21:15:05,524 [DEBUG] PIL.Image: Importing DcxImagePlugin
+2026-04-22 21:15:05,526 [DEBUG] PIL.Image: Importing DdsImagePlugin
+2026-04-22 21:15:05,529 [DEBUG] PIL.Image: Importing EpsImagePlugin
+2026-04-22 21:15:05,530 [DEBUG] PIL.Image: Importing FitsImagePlugin
+2026-04-22 21:15:05,533 [DEBUG] PIL.Image: Importing FliImagePlugin
+2026-04-22 21:15:05,534 [DEBUG] PIL.Image: Importing FpxImagePlugin
+2026-04-22 21:15:05,536 [DEBUG] PIL.Image: Image: failed to import FpxImagePlugin: No module named 'olefile'
+2026-04-22 21:15:05,536 [DEBUG] PIL.Image: Importing FtexImagePlugin
+2026-04-22 21:15:05,537 [DEBUG] PIL.Image: Importing GbrImagePlugin
+2026-04-22 21:15:05,537 [DEBUG] PIL.Image: Importing GifImagePlugin
+2026-04-22 21:15:05,537 [DEBUG] PIL.Image: Importing GribStubImagePlugin
+2026-04-22 21:15:05,538 [DEBUG] PIL.Image: Importing Hdf5StubImagePlugin
+2026-04-22 21:15:05,538 [DEBUG] PIL.Image: Importing IcnsImagePlugin
+2026-04-22 21:15:05,541 [DEBUG] PIL.Image: Importing IcoImagePlugin
+2026-04-22 21:15:05,542 [DEBUG] PIL.Image: Importing ImImagePlugin
+2026-04-22 21:15:05,543 [DEBUG] PIL.Image: Importing ImtImagePlugin
+2026-04-22 21:15:05,544 [DEBUG] PIL.Image: Importing IptcImagePlugin
+2026-04-22 21:15:05,544 [DEBUG] PIL.Image: Importing JpegImagePlugin
+2026-04-22 21:15:05,544 [DEBUG] PIL.Image: Importing Jpeg2KImagePlugin
+2026-04-22 21:15:05,544 [DEBUG] PIL.Image: Importing McIdasImagePlugin
+2026-04-22 21:15:05,545 [DEBUG] PIL.Image: Importing MicImagePlugin
+2026-04-22 21:15:05,545 [DEBUG] PIL.Image: Image: failed to import MicImagePlugin: No module named 'olefile'
+2026-04-22 21:15:05,545 [DEBUG] PIL.Image: Importing MpegImagePlugin
+2026-04-22 21:15:05,546 [DEBUG] PIL.Image: Importing MpoImagePlugin
+2026-04-22 21:15:05,549 [DEBUG] PIL.Image: Importing MspImagePlugin
+2026-04-22 21:15:05,551 [DEBUG] PIL.Image: Importing PalmImagePlugin
+2026-04-22 21:15:05,552 [DEBUG] PIL.Image: Importing PcdImagePlugin
+2026-04-22 21:15:05,553 [DEBUG] PIL.Image: Importing PcxImagePlugin
+2026-04-22 21:15:05,553 [DEBUG] PIL.Image: Importing PdfImagePlugin
+2026-04-22 21:15:05,560 [DEBUG] PIL.Image: Importing PixarImagePlugin
+2026-04-22 21:15:05,561 [DEBUG] PIL.Image: Importing PngImagePlugin
+2026-04-22 21:15:05,561 [DEBUG] PIL.Image: Importing PpmImagePlugin
+2026-04-22 21:15:05,562 [DEBUG] PIL.Image: Importing PsdImagePlugin
+2026-04-22 21:15:05,564 [DEBUG] PIL.Image: Importing QoiImagePlugin
+2026-04-22 21:15:05,564 [DEBUG] PIL.Image: Importing SgiImagePlugin
+2026-04-22 21:15:05,565 [DEBUG] PIL.Image: Importing SpiderImagePlugin
+2026-04-22 21:15:05,566 [DEBUG] PIL.Image: Importing SunImagePlugin
+2026-04-22 21:15:05,566 [DEBUG] PIL.Image: Importing TgaImagePlugin
+2026-04-22 21:15:05,566 [DEBUG] PIL.Image: Importing TiffImagePlugin
+2026-04-22 21:15:05,567 [DEBUG] PIL.Image: Importing WebPImagePlugin
+2026-04-22 21:15:05,572 [DEBUG] PIL.Image: Importing WmfImagePlugin
+2026-04-22 21:15:05,573 [DEBUG] PIL.Image: Importing XbmImagePlugin
+2026-04-22 21:15:05,574 [DEBUG] PIL.Image: Importing XpmImagePlugin
+2026-04-22 21:15:05,575 [DEBUG] PIL.Image: Importing XVThumbImagePlugin
+2026-04-22 21:15:06,657 [INFO] controller: Available controllers changed: [{'id': 0, 'name': 'DualSense Wireless Controller', 'display': 'DualSense Wireless Controller (0)'}, {'id': 1, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (1)'}, {'id': 2, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (2)'}]
+2026-04-22 21:15:06,657 [INFO] main: UI update available controllers: [{'id': 0, 'name': 'DualSense Wireless Controller', 'display': 'DualSense Wireless Controller (0)'}, {'id': 1, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (1)'}, {'id': 2, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (2)'}]
+2026-04-22 21:15:06,658 [INFO] controller: Connected to joystick 'DualSense Wireless Controller' (Index: 0)
+2026-04-22 21:15:06,658 [INFO] main: UI update connection change: True, DualSense Wireless Controller
+2026-04-22 21:15:06,728 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:15:06,835 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:15:06,939 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:15:13,881 [INFO] main: Quitting completely...
+2026-04-22 21:15:13,881 [INFO] main: Quitting PS2GHtoPC...
+2026-04-22 21:15:13,885 [INFO] controller: Shutting down controller reader loop
+2026-04-22 21:30:26,141 [INFO] main: Starting PS2GHtoPC Application...
+2026-04-22 21:30:27,179 [DEBUG] PIL.Image: Importing AvifImagePlugin
+2026-04-22 21:30:27,186 [DEBUG] PIL.Image: Importing BlpImagePlugin
+2026-04-22 21:30:27,187 [DEBUG] PIL.Image: Importing BmpImagePlugin
+2026-04-22 21:30:27,187 [DEBUG] PIL.Image: Importing BufrStubImagePlugin
+2026-04-22 21:30:27,188 [DEBUG] PIL.Image: Importing CurImagePlugin
+2026-04-22 21:30:27,189 [DEBUG] PIL.Image: Importing DcxImagePlugin
+2026-04-22 21:30:27,190 [DEBUG] PIL.Image: Importing DdsImagePlugin
+2026-04-22 21:30:27,195 [DEBUG] PIL.Image: Importing EpsImagePlugin
+2026-04-22 21:30:27,199 [DEBUG] PIL.Image: Importing FitsImagePlugin
+2026-04-22 21:30:27,201 [DEBUG] PIL.Image: Importing FliImagePlugin
+2026-04-22 21:30:27,202 [DEBUG] PIL.Image: Importing FpxImagePlugin
+2026-04-22 21:30:27,204 [DEBUG] PIL.Image: Image: failed to import FpxImagePlugin: No module named 'olefile'
+2026-04-22 21:30:27,204 [DEBUG] PIL.Image: Importing FtexImagePlugin
+2026-04-22 21:30:27,206 [DEBUG] PIL.Image: Importing GbrImagePlugin
+2026-04-22 21:30:27,207 [DEBUG] PIL.Image: Importing GifImagePlugin
+2026-04-22 21:30:27,207 [DEBUG] PIL.Image: Importing GribStubImagePlugin
+2026-04-22 21:30:27,208 [DEBUG] PIL.Image: Importing Hdf5StubImagePlugin
+2026-04-22 21:30:27,208 [DEBUG] PIL.Image: Importing IcnsImagePlugin
+2026-04-22 21:30:27,212 [DEBUG] PIL.Image: Importing IcoImagePlugin
+2026-04-22 21:30:27,214 [DEBUG] PIL.Image: Importing ImImagePlugin
+2026-04-22 21:30:27,216 [DEBUG] PIL.Image: Importing ImtImagePlugin
+2026-04-22 21:30:27,216 [DEBUG] PIL.Image: Importing IptcImagePlugin
+2026-04-22 21:30:27,217 [DEBUG] PIL.Image: Importing JpegImagePlugin
+2026-04-22 21:30:27,217 [DEBUG] PIL.Image: Importing Jpeg2KImagePlugin
+2026-04-22 21:30:27,217 [DEBUG] PIL.Image: Importing McIdasImagePlugin
+2026-04-22 21:30:27,218 [DEBUG] PIL.Image: Importing MicImagePlugin
+2026-04-22 21:30:27,219 [DEBUG] PIL.Image: Image: failed to import MicImagePlugin: No module named 'olefile'
+2026-04-22 21:30:27,219 [DEBUG] PIL.Image: Importing MpegImagePlugin
+2026-04-22 21:30:27,220 [DEBUG] PIL.Image: Importing MpoImagePlugin
+2026-04-22 21:30:27,226 [DEBUG] PIL.Image: Importing MspImagePlugin
+2026-04-22 21:30:27,227 [DEBUG] PIL.Image: Importing PalmImagePlugin
+2026-04-22 21:30:27,228 [DEBUG] PIL.Image: Importing PcdImagePlugin
+2026-04-22 21:30:27,228 [DEBUG] PIL.Image: Importing PcxImagePlugin
+2026-04-22 21:30:27,229 [DEBUG] PIL.Image: Importing PdfImagePlugin
+2026-04-22 21:30:27,237 [DEBUG] PIL.Image: Importing PixarImagePlugin
+2026-04-22 21:30:27,238 [DEBUG] PIL.Image: Importing PngImagePlugin
+2026-04-22 21:30:27,239 [DEBUG] PIL.Image: Importing PpmImagePlugin
+2026-04-22 21:30:27,239 [DEBUG] PIL.Image: Importing PsdImagePlugin
+2026-04-22 21:30:27,239 [DEBUG] PIL.Image: Importing QoiImagePlugin
+2026-04-22 21:30:27,240 [DEBUG] PIL.Image: Importing SgiImagePlugin
+2026-04-22 21:30:27,241 [DEBUG] PIL.Image: Importing SpiderImagePlugin
+2026-04-22 21:30:27,241 [DEBUG] PIL.Image: Importing SunImagePlugin
+2026-04-22 21:30:27,242 [DEBUG] PIL.Image: Importing TgaImagePlugin
+2026-04-22 21:30:27,244 [DEBUG] PIL.Image: Importing TiffImagePlugin
+2026-04-22 21:30:27,244 [DEBUG] PIL.Image: Importing WebPImagePlugin
+2026-04-22 21:30:27,249 [DEBUG] PIL.Image: Importing WmfImagePlugin
+2026-04-22 21:30:27,250 [DEBUG] PIL.Image: Importing XbmImagePlugin
+2026-04-22 21:30:27,251 [DEBUG] PIL.Image: Importing XpmImagePlugin
+2026-04-22 21:30:27,251 [DEBUG] PIL.Image: Importing XVThumbImagePlugin
+2026-04-22 21:30:28,334 [INFO] controller: Available controllers changed: [{'id': 0, 'name': 'DualSense Wireless Controller', 'display': 'DualSense Wireless Controller (0)'}, {'id': 1, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (1)'}, {'id': 2, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (2)'}]
+2026-04-22 21:30:28,334 [INFO] main: UI update available controllers: [{'id': 0, 'name': 'DualSense Wireless Controller', 'display': 'DualSense Wireless Controller (0)'}, {'id': 1, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (1)'}, {'id': 2, 'name': 'Twin USB Joystick', 'display': 'Twin USB Joystick (2)'}]
+2026-04-22 21:30:28,532 [INFO] controller: Connected to joystick 'DualSense Wireless Controller' (Index: 0)
+2026-04-22 21:30:28,532 [INFO] main: UI update connection change: True, DualSense Wireless Controller
+2026-04-22 21:30:28,603 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:30:28,709 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:30:28,813 [DEBUG] controller: Event JoyDeviceAdded received
+2026-04-22 21:30:35,037 [INFO] main: User selected controller: Twin USB Joystick (2)
+2026-04-22 21:30:35,037 [INFO] controller: Setting preferred controller to: Twin USB Joystick (2)
+2026-04-22 21:30:35,037 [DEBUG] controller: Quitting current joystick to switch preferred
+2026-04-22 21:30:36,670 [INFO] controller: Connected to joystick 'Twin USB Joystick' (Index: 2)
+2026-04-22 21:30:36,671 [INFO] main: UI update connection change: True, Twin USB Joystick
+2026-04-22 21:30:42,918 [INFO] main: Quitting completely...
+2026-04-22 21:30:42,918 [INFO] main: Quitting PS2GHtoPC...
+2026-04-22 21:30:42,920 [INFO] controller: Shutting down controller reader loop
